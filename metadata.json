@@ -1,0 +1,6 @@
+{
+  "name": "Apollo Dental Clinic",
+  "description": "Premium dental clinic website and online appointment booking system for Apollo Dental in Raipur, featuring comprehensive treatments, technology showcase, and patient care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
